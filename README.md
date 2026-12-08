@@ -10,7 +10,7 @@
 | 2 | [2つの自動調整はなぜ揺れるのか — 抽象モデルと安定境界](articles/02-stability-boundary.md) | 公開 |
 | 3 | [意外な構造 — FEC側は単独では不安定、安定は結合が支える](articles/03-fec-alone-unstable.md) | 公開 |
 | 4 | [当時の波形の正体 — 発振ではなく「完成待ち」だった](articles/04-reclassification.md) | 公開 |
-| 5 | [数式の地形図とパケットの現実 — ns-3で見えた実装の細部](articles/05-ns3.md) | 準備中 |
+| 5 | [数式の地形図とパケットの現実 — ns-3で見えた実装の細部](articles/05-ns3.md) | 公開 |
 | 6 | [修論そのものの再検証 — hop-weightedは逆向きだったが、配信率には効かなかった](articles/06-thesis-reverification.md) | 準備中 |
 
 各記事には、学部4年生程度を想定した解説を入れている。
